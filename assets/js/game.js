@@ -148,7 +148,7 @@
     var head = el("div", "shots-head");
     head.append(el("h2", "eyebrow", "// screens"), el("span", "shots-count", String(g.screenshots.length).padStart(2, "0") + " shots · swipe →"));
     shots.append(head);
-    var row = el("div", "shots-row");
+    var row = el("div", g.shotsNatural ? "shots-row shots-row--natural" : "shots-row");
     var srcs = g.screenshots.map(function (s) { return base + s; });
     srcs.forEach(function (src, n) {
       var btn = el("button", "shot");

@@ -76,7 +76,9 @@ window.GAMES = [
     colors: { accent: "#a06bff", accent2: "#ffe04a", bg: "#140a2e" },
     icon: "assets/games/blockazam/icon.png",
     cover: "assets/games/blockazam/shot-2.webp",
+    shotsNatural: true, // скріншоти у власних пропорціях (для вертикальних ігор); без цього рядка обрізаються до 16:9
     screenshots: [
+      "assets/games/blockazam/banner.webp",
       "assets/games/blockazam/shot-1.webp",
       "assets/games/blockazam/shot-2.webp",
       "assets/games/blockazam/shot-3.webp",
