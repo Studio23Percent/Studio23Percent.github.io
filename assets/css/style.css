@@ -593,7 +593,8 @@ a:focus-visible, .mark:focus-visible { outline: 2px solid var(--accent); outline
 .lightbox[hidden] { display: none; }
 .lightbox img {
   max-width: 100%;
-  max-height: 100%;
+  max-height: calc(100vh - 112px); /* screen minus the lightbox padding, so tall pictures fit too */
+  max-height: calc(100dvh - 112px);
   border-radius: 12px;
   user-select: none;
 }
