@@ -62,5 +62,32 @@ window.GAMES = [
       telegram: "",
       tiktok: ""
     }
+  },
+  {
+    id: "blockazam",
+    page: "blockazam/",
+    title: "Blockazam",
+    platforms: "Android",
+    tagline: "Block puzzle with bombs, bolts and chain reactions.",
+    description: [
+      "Drag blocks onto the 8x8 board, fill rows and columns and set off bombs, bolts and stars. One special block can set off another, so a single move can clear half the board.",
+      "Five styles, each with its own look and sounds, a global Top 100 and no timers. Just you, the board and your best score."
+    ],
+    colors: { accent: "#a06bff", accent2: "#ffe04a", bg: "#140a2e" },
+    icon: "assets/games/blockazam/icon.png",
+    cover: "assets/games/blockazam/shot-2.webp",
+    screenshots: [
+      "assets/games/blockazam/shot-1.webp",
+      "assets/games/blockazam/shot-2.webp",
+      "assets/games/blockazam/shot-3.webp",
+      "assets/games/blockazam/shot-4.webp",
+      "assets/games/blockazam/shot-5.webp"
+    ],
+    links: {
+      googlePlay: "",   // після публікації: https://play.google.com/store/apps/details?id=com.studio23percent.blockazam
+      appStore: "",
+      telegram: "",
+      tiktok: ""
+    }
   }
 ];
