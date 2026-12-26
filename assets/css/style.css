@@ -576,10 +576,11 @@ a:focus-visible, .mark:focus-visible { outline: 2px solid var(--accent); outline
 .shot:hover { border-color: var(--accent); transform: translateY(-3px); }
 .shot:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .shot img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
-/* games.js → shotsNatural: every picture keeps its own proportions */
-.shots-row--natural { align-items: flex-start; }
+/* games.js → shotsNatural: every picture keeps its own proportions, all are the same height
+   (480px on a computer, smaller on phones). A wide banner may go past the screen edge. */
+.shots-row--natural { scroll-snap-type: x proximity; }
 .shots-row--natural .shot { width: auto; }
-.shots-row--natural .shot img { width: auto; height: auto; max-width: 82vw; max-height: 480px; aspect-ratio: auto; }
+.shots-row--natural .shot img { width: auto; height: min(480px, 76vw); max-width: none; aspect-ratio: auto; }
 
 .lightbox {
   position: fixed;
