@@ -86,7 +86,7 @@ window.GAMES = [
       "assets/games/blockazam/shot-5.webp"
     ],
     links: {
-      googlePlay: "",   // після публікації: https://play.google.com/store/apps/details?id=com.studio23percent.blockazam
+      googlePlay: "https://play.google.com/store/apps/details?id=com.studio23percent.blockazam",
       appStore: "",
       telegram: "",
       tiktok: ""
