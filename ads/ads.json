@@ -1,5 +1,8 @@
 {
+  "firstAfter": 5,
+  "actionsBetween": 9,
   "minutesBetween": 3,
+  "showOffline": false,
   "quietDaysAfterClick": 14,
   "ads": [
     {
