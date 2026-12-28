@@ -1,0 +1,16 @@
+{
+  "minutesBetween": 3,
+  "quietDaysAfterClick": 14,
+  "ads": [
+    {
+      "id": "blockazam",
+      "title": "Blockazam",
+      "text": "Block puzzle with chain reactions",
+      "button": "Install",
+      "video": "blockazam/video_1.mp4",
+      "icon": "blockazam/icon.png",
+      "android": "https://play.google.com/store/apps/details?id=com.studio23percent.blockazam",
+      "ios": ""
+    }
+  ]
+}
