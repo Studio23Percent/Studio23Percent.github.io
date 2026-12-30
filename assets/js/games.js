@@ -91,5 +91,35 @@ window.GAMES = [
       telegram: "",
       tiktok: ""
     }
+  },
+  {
+    id: "copzilla",
+    page: "copzilla/",
+    title: "Copzilla",
+    platforms: "Android",
+    tagline: "Endless police car chase. One finger, six wanted stars.",
+    description: [
+      "Drift away from the police, trick cop cars into crashing into each other and stay free as long as you can. Every star makes it worse: SUVs, interceptors, a helicopter, tanks and air strikes.",
+      "Unlock eight cars, from a small hatchback to your own tank. The map is new in every chase, by day and by night, and the world Top 100 is waiting."
+    ],
+    colors: { accent: "#ff5a3c", accent2: "#ffd133", bg: "#241018" },
+    icon: "assets/games/copzilla/icon.png",
+    cover: "assets/games/copzilla/banner.png",
+    shotsNatural: true,
+    screenshots: [
+      "assets/games/copzilla/banner.png",
+      "assets/games/copzilla/shot-1.png",
+      "assets/games/copzilla/shot-2.png",
+      "assets/games/copzilla/shot-3.png",
+      "assets/games/copzilla/shot-4.png",
+      "assets/games/copzilla/shot-5.png",
+      "assets/games/copzilla/shot-6.png"
+    ],
+    links: {
+      googlePlay: "",  // після публікації: https://play.google.com/store/apps/details?id=com.studio23percent.copzilla
+      appStore: "",
+      telegram: "",
+      tiktok: ""
+    }
   }
 ];
